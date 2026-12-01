@@ -1,0 +1,1548 @@
+.header-right-content ul li {
+  padding-left: 0;
+  padding-right: 30px;
+  margin-right: 0;
+  margin-left: 45px;
+}
+
+.header-right-content ul li:last-child {
+  margin-left: 0;
+}
+
+.header-right-content ul li img {
+  left: auto;
+  right: 0;
+}
+
+.header-right-content ul li::after {
+  right: auto;
+  left: -20px;
+}
+
+.header-left-bar-text ul li {
+  margin-right: 0;
+  margin-left: 12px;
+}
+
+.header-left-bar-text ul li:last-child {
+  margin-left: 0;
+}
+
+.header-left-bar-text ul li::after {
+  right: auto;
+  left: -8px;
+}
+
+.main-navbar .navbar .navbar-nav .nav-item:first-child {
+  margin-left: 15px;
+  margin-right: 0;
+}
+
+.main-navbar .navbar .navbar-nav .nav-item:last-child {
+  margin-left: 0;
+  margin-right: 15px;
+}
+
+.main-navbar .navbar .navbar-nav .nav-item .dropdown-menu {
+  left: auto;
+  right: 0;
+}
+
+.main-navbar .navbar .navbar-nav .nav-item .dropdown-menu li .nav-link i {
+  right: auto;
+  left: 15px;
+}
+
+.main-navbar .navbar .others-options {
+  margin-left: 0;
+  margin-right: 50px;
+}
+
+.main-navbar .navbar .others-options .option-item .searchbtn {
+  margin-right: 0;
+  margin-left: 33px;
+}
+
+.single-banner-content {
+  margin-right: 0;
+  margin-left: -25px;
+}
+
+.single-banner-content p {
+  padding-right: 0;
+  padding-left: 20px;
+}
+
+.single-banner-image .banner-image3s {
+  text-align: end;
+}
+
+.single-banner-image .banner-image3s .banner-shape {
+  right: auto;
+  left: 55px;
+}
+
+.single-banner-image .customer-services {
+  padding: 20px 95px 20px 25px;
+}
+
+.single-banner-image .customer-services .hours {
+  left: auto;
+  right: 22px;
+}
+
+.single-banner-image .happy-customer-card h2 .target {
+  right: -3px;
+}
+
+.single-banner-image .happy-customer-card ul li {
+  margin-left: 0;
+  margin-right: -17px;
+}
+
+.single-banner-image .happy-customer-card ul li:first-child {
+  margin-right: 0;
+}
+
+.banner-area .banner-shape-4 {
+  left: auto;
+  right: 115px;
+}
+
+.banner-area .banner-shape-3 {
+  right: auto;
+  left: 126px;
+}
+
+.single-banner-content .banner-shape-6 {
+  left: auto;
+  right: 356px;
+}
+
+.single-banner-content .banner-btn .banner-video-watch p {
+  max-width: 95px;
+  padding-right: 20px !important;
+  padding-left: 0;
+}
+
+.search-area .close-searchbox {
+  left: 20px;
+  right: auto;
+}
+
+.panther-area::after {
+  border-radius: 200px 0px 0px 200px;
+  left: auto;
+  right: 0;
+}
+
+.client-odometer h2 .target {
+  right: auto;
+  left: 13px;
+}
+
+.section-title.left-title {
+  text-align: start;
+}
+
+.about-area .about-shape3 {
+  right: auto;
+  left: 195px;
+}
+
+.single-about-image .about-shape-1 {
+  left: auto;
+  right: -38px;
+}
+
+.single-about-image .about-shape {
+  right: -127px;
+  left: auto;
+}
+
+.single-about-content ul li {
+  padding-left: 0;
+  padding-right: 25px;
+}
+
+.single-about-content ul li img {
+  left: auto;
+  right: 0;
+}
+
+.single-about-content .about-btn .call-experts {
+  margin-left: 0;
+  margin-right: 33px;
+  padding-left: 0;
+  padding-right: 80px;
+}
+
+.single-about-content .about-btn .call-experts .phone-call {
+  left: 0;
+  right: 0;
+}
+
+.single-services-card .services-icon {
+  margin-right: 0;
+  margin-left: 18px;
+}
+
+.free-quote-image .free-quote-main {
+  margin-right: 0;
+  margin-left: -80px;
+  position: relative;
+  right: 82px;
+}
+
+.free-quote-image .free-quote-shape {
+  left: -55px;
+  right: 100px;
+}
+
+.form-group .form-control {
+  text-align: right;
+}
+
+.range-slider .dolor p {
+  left: 0;
+  right: 5px;
+}
+
+.free-quote-area .free-quote-shape2 {
+  left: 0;
+  right: 130px;
+}
+
+.free-quote-area .free-quote-shape1 {
+  right: auto;
+  left: 190px;
+}
+
+.single-odometer-item-2 {
+  margin-left: 0;
+  margin-right: -40px;
+}
+
+.odometer-area::after {
+  right: auto;
+  left: 0;
+  border-radius: 0px 200px 200px 0px;
+}
+
+.odometer-area .col-lg-8 .col-lg-4:nth-child(3) .single-odometer-item {
+  right: auto;
+  left: 45px;
+}
+
+.single-odometer-item h2 .target {
+  right: auto;
+  left: 18px;
+}
+
+.single-testimonials-img .testimonials-main {
+  left: 83px;
+  right: 0;
+}
+
+.single-testimonials-img .testimonials-img2 {
+  left: auto;
+  right: -35px;
+}
+
+.single-testimonials-img .testimonials-img3 {
+  right: auto;
+  left: 90px;
+}
+
+.testimonials-slider.owl-theme .owl-nav {
+  right: auto;
+  left: -120px;
+}
+
+.testimonials-item .testimonials-client img {
+  margin-right: 0;
+  margin-left: 20px;
+}
+
+.testimonials-item .testimonials-card .quote-icon {
+  right: auto;
+  left: 33px;
+}
+
+.single-blog-card .date {
+  left: 0;
+  border-radius: 0px 30px 30px 0px;
+  right: auto;
+}
+
+.single-blog-card .single-blog-content ul li {
+  padding-left: 0;
+  padding-right: 42px;
+  margin-right: 0;
+  margin-left: 30px;
+}
+
+.single-blog-card .single-blog-content ul li:last-child {
+  margin-left: 0;
+}
+
+.single-blog-card .single-blog-content ul li .admin {
+  left: auto;
+  right: 0;
+}
+
+.subscribe-area::after {
+  left: auto;
+  right: 0;
+  border-radius: 200px 0px 0px 200px;
+}
+
+.subscribe-area::before {
+  left: auto;
+  right: 0;
+}
+
+.subscribe-from .newsletter-form .form-control {
+  text-align: right;
+}
+
+.subscribe-from .newsletter-form .default-btn {
+  right: auto;
+  left: 5px;
+}
+
+.footer-area .col-lg-3 :nth-child(4) .footer-widget {
+  padding-left: 0;
+  padding-right: 39px;
+}
+
+.footer-widget.footer-widget-link2 {
+  padding-left: 0;
+  padding-right: 115px;
+}
+
+.footer-widget.footer-widget-link {
+  padding-left: 0;
+  padding-right: 50px;
+}
+
+.footer-widget p {
+  margin-right: 0;
+  margin-left: -30px;
+}
+
+.footer-widget .follow-list li {
+  margin-right: 0;
+  margin-left: 5px;
+}
+
+.footer-widget .follow-list li:last-child {
+  margin-left: 0;
+}
+
+.footer-widget .footer-widget-list li a {
+  padding-left: 0;
+  padding-right: 25px;
+}
+
+.footer-widget .footer-widget-list li a i {
+  left: auto;
+  right: 0;
+  top: 55%;
+}
+
+.footer-widget .touch-content {
+  padding: 13px 60px 13px 10px;
+}
+
+.footer-widget .touch-content .contact-icon {
+  left: auto;
+  right: 0;
+}
+
+.footer-widget .touch-content p {
+  padding-right: 0;
+}
+
+.single-banner-2-img .banner-2main {
+  left: 37px;
+  right: 0;
+}
+
+.single-banner-two-content {
+  padding-left: 0;
+  padding-right: 60px;
+}
+
+.single-banner-two-content .banner-btn .default-btn.btn-style {
+  margin-left: 0;
+  margin-right: 26px;
+}
+
+.header-area.style-2 .header-right-content ul li::after {
+  right: auto;
+  left: -25px;
+}
+
+.header-area.style-2 .header-left-bar-text ul li {
+  margin-right: 0;
+}
+
+.panther-content h2 {
+  margin-left: 0;
+  margin-right: 5px;
+}
+
+.panther-content h2 .target {
+  right: auto;
+  left: 8px;
+}
+
+.single-about-2-content .section-title p {
+  margin-right: 0;
+  margin-left: -15px;
+}
+
+.about2-img {
+  margin-left: 0;
+  margin-right: 55px;
+}
+
+.about2-img .about2-img1 {
+  right: auto;
+  left: 40px;
+  margin-left: unset;
+  margin-right: auto;
+}
+
+.about2-img .about2-odometer-card {
+  left: auto;
+  right: 158px;
+}
+
+.about-style-2-area .about-two-shape {
+  left: 0;
+  right: 10%;
+}
+
+.odometer-two-content h2 .target {
+  right: auto;
+  left: 18px;
+}
+
+.odometer-two-area .col-lg-3:nth-child(1) .odometer-two-content {
+  left: auto;
+  right: -52px;
+}
+
+.odometer-two-area .col-lg-3:nth-child(2) .odometer-two-content {
+  left: auto;
+  right: -45px;
+}
+
+.odometer-two-area .col-lg-3:nth-child(4) .odometer-two-content {
+  left: -40px;
+  right: auto;
+}
+
+.single-services-two-content {
+  padding-left: 0;
+  padding-right: 200px;
+}
+
+.single-services-two-content .services-btn {
+  left: auto;
+  right: -95px;
+}
+
+.single-services-two-content .services-shape3 {
+  left: auto;
+  right: 25px;
+}
+
+.single-services-two-content .services-card-two {
+  left: auto;
+  right: -134px;
+}
+
+.single-services-two-content .services-card-two.card3 {
+  left: auto;
+  right: 40px;
+  top: 10px;
+}
+
+.single-services-two-content .services-card-two.card2 {
+  left: auto;
+  right: -40px;
+}
+
+.single-services-two-content .services-card-two.card4 {
+  left: auto;
+  right: -30px;
+}
+
+.single-services-two-content .services-card-two .services-icon {
+  left: auto;
+  right: 0;
+}
+
+.single-portfolio-card .portfolio-content .portfolio-icon a {
+  left: auto;
+  right: -5.5px;
+}
+
+.single-recruitment-content ul li {
+  padding-left: 0;
+  padding-right: 25px;
+}
+
+.single-recruitment-content ul li img {
+  left: auto;
+  right: 0;
+}
+
+.recruitment-area .recruitment-shape {
+  left: 10%;
+  right: 0;
+}
+
+.subscribe-from.subscribe-from-style-2 .newsletter-form .default-btn {
+  right: auto;
+}
+
+.subscribe-two-area::before {
+  right: auto;
+  left: 0;
+}
+
+.subscribe-two-area::after {
+  right: auto;
+  left: 182px;
+}
+
+.single-team-card .single-team-content ul li {
+  margin-right: 0;
+  margin-left: 10px;
+}
+
+.single-team-card .single-team-content ul li:last-child {
+  margin-left: 0;
+}
+
+.single-banner-3-img {
+  left: auto;
+  right: 31px;
+}
+
+.single-banner-3-img .banner-three-img1 {
+  display: none;
+}
+
+.single-banner-3-img .banner-three-img2 {
+  display: none;
+}
+
+.single-banner-3-img .banner-three-img3 {
+  display: none;
+}
+
+.single-banner-3-img .banner-three-img4 {
+  display: none;
+}
+
+.single-banner-3-img .banner-three-img5 {
+  display: none;
+}
+
+.single-banner-3-img .banner-three-main {
+  display: block;
+}
+
+.banner-three-area .banner-three-img6 {
+  right: auto;
+  left: 175px;
+}
+
+.banner-three-area .banner-three-img7 {
+  right: auto;
+  left: 0;
+}
+
+.banner-three-area .banner-three-img8 {
+  left: auto;
+  right: 0;
+}
+
+.single-banner-three-content .banner-btn .default-btn.btn-style30 {
+  margin-right: 26px;
+  margin-left: 0;
+}
+
+.about-three-img {
+  padding-right: 0;
+  margin-left: 10px;
+}
+
+.single-about-three-content {
+  padding-left: 0;
+  padding-right: 50px;
+}
+
+.single-about-three-content .section-title h2 {
+  margin-right: 0;
+  margin-left: -25px;
+}
+
+.single-about-three-content .section-title p {
+  margin-right: 0;
+  margin-left: -25px;
+}
+
+.services-three-card .services-card .services-icon {
+  margin-right: 0;
+  margin-left: 18px;
+}
+
+.free-quote-image-three .free-quote-three-shape-2 {
+  right: auto;
+  left: -30px;
+}
+
+.free-quote-image-three .free-quote-video-play {
+  left: auto;
+  right: 35px;
+}
+
+.single-pricing-plan-card::after {
+  border-radius: 60px 0px;
+}
+
+.single-insurance-benefits-content .insurance-benefits-card .insurance-benefits-text span {
+  margin-right: 0;
+  margin-left: 8px;
+}
+
+.insurance-benefits-img .insurance-benefits-shape-1 {
+  left: auto;
+  right: 0;
+}
+
+.insurance-benefits-img .insurance-benefits-shape-2 {
+  right: auto;
+  left: 50px;
+}
+
+.testimonials-area.testimonials-two-area .testimonials-3-shape {
+  right: auto;
+  left: 328px;
+}
+
+.single-page-banner-content ul li {
+  margin-right: 0;
+  margin-left: 15px;
+}
+
+.single-page-banner-content ul li::after {
+  right: auto;
+  left: -12px;
+}
+
+.categories ul li a i {
+  right: auto;
+  left: 18px;
+}
+
+.help-contact-card .call-experts {
+  padding-left: 0;
+  padding-right: 80px;
+}
+
+.help-contact-card .call-experts .phone-call {
+  left: auto;
+  right: 0;
+}
+
+.single-services-details-content {
+  padding-right: 0;
+  padding-left: 20px;
+}
+
+.download-app .default-btn img {
+  margin-right: 0;
+  margin-left: 15px;
+}
+
+.single-services-details-content .blog-details-list li {
+  padding-left: 0;
+  margin-right: 25px;
+}
+
+.single-services-details-content .blog-details-list li img {
+  left: auto;
+  right: -25px;
+}
+
+.faqs-content .faqs-item .accordion .accordion-item .accordion-header .accordion-button::after {
+  right: auto;
+  left: 24px;
+}
+
+.testimonials-item .testimonials-card.testimonials-card-page .quote-icon {
+  right: auto;
+  left: 40px;
+}
+
+.pagination-area .page-numbers {
+  margin-right: 0;
+  margin-left: 10px;
+}
+
+.my-account-form .account-text p {
+  text-align: end;
+}
+
+.privacy-text h3 {
+  padding-left: 0;
+  padding-right: 25px;
+}
+
+.privacy-text h3::after {
+  left: auto;
+  right: 0;
+}
+
+.single-portfolio-details-content .portfolio-details-list ul li {
+  padding-left: 0;
+  padding-right: 28px;
+}
+
+.single-portfolio-details-content .portfolio-details-list ul li img {
+  left: auto;
+  right: 0;
+}
+
+.single-portfolio-details-content .single-portfolio-card2 .services-icon {
+  margin-right: 0;
+  margin-left: 15px;
+}
+
+.search-box .search-form .search-button {
+  right: auto;
+  left: 7px;
+}
+
+.recent-posts .recent-post-card {
+  padding-left: 0;
+  padding-right: 100px;
+}
+
+.recent-posts .recent-post-card .recent-post-img {
+  left: auto;
+  right: 0;
+}
+
+.tags-card ul li {
+  margin-right: 0;
+  margin-left: 12px;
+}
+
+.tags-card ul li:last-child {
+  margin-left: 0;
+}
+
+.single-blog-details-content .blog-details-card .blog-details-icon {
+  right: auto;
+  left: 35px;
+}
+
+.single-blog-details-content .blog-details-card span {
+  padding-left: 0;
+  padding-right: 50px;
+}
+
+.single-blog-details-content .blog-details-card span::after {
+  left: auto;
+  right: 83px;
+}
+
+.single-blog-details-content .blog-details-list li {
+  padding-left: 0;
+  padding-right: 25px;
+}
+
+.single-blog-details-content .blog-details-list li img {
+  left: auto;
+  right: 0;
+}
+
+.single-blog-details-content .blog-tag-item .share-content ul li {
+  margin-right: 0;
+  margin-left: 5px;
+}
+
+.single-blog-details-content .blog-tag-item .share-content ul li:last-child {
+  margin-left: 0;
+}
+
+.author-page .testimonials-client .testimonials-text {
+  padding-left: 0;
+  padding-right: 115px;
+}
+
+.author-page .testimonials-client .testimonials-text img {
+  left: auto;
+  right: 0;
+}
+
+.contact-card {
+  padding: 30px 135px 30px 40px;
+}
+
+.contact-card .contact-icon {
+  left: auto;
+  right: 40px;
+}
+
+.banner-area .banner-shape-7 {
+  left: 26%;
+  right: 0;
+}
+
+@media only screen and (max-width: 767px) {
+  .mean-container a.meanmenu-reveal {
+    right: auto !important;
+    left: 0 !important;
+  }
+  .others-option-for-responsive .dot-menu {
+    right: auto;
+    left: 52px;
+  }
+  .header-right-content ul li {
+    padding-right: 15px;
+    margin-left: 15px;
+  }
+  .header-right-content ul li::after {
+    left: -5px;
+  }
+  .others-option-for-responsive .container .container {
+    right: auto;
+    left: 10px;
+  }
+  .others-option-for-responsive .container .container .option-inner .others-options .option-item .searchbtn {
+    margin-right: 0;
+    margin-left: 15px;
+  }
+  .single-banner-content {
+    margin-right: 0;
+    margin-left: 0;
+  }
+  .single-banner-image .customer-services {
+    padding: 20px 70px 20px 10px;
+  }
+  .panther-area::after {
+    border-radius: 0px;
+  }
+  .single-about-image .about-shape-1 {
+    left: auto;
+    right: 0;
+  }
+  .single-about-content .about-btn .call-experts {
+    margin-right: 0;
+  }
+  .free-quote-image .free-quote-main {
+    margin-right: 0;
+    margin-left: 0;
+    right: 0;
+  }
+  .free-quote-image .free-quote-shape {
+    left: 0;
+    right: 0;
+  }
+  .odometer-area::after {
+    border-radius: 0px;
+  }
+  .single-odometer-item h2 .target {
+    right: auto;
+    left: 0;
+  }
+  .odometer-area .col-lg-8 .col-lg-4:nth-child(3) .single-odometer-item {
+    right: auto;
+    left: 0;
+  }
+  .single-odometer-item-2 {
+    margin-left: 0;
+    margin-right: 0;
+  }
+  .single-testimonials-img .testimonials-main {
+    left: 0;
+    right: 0;
+  }
+  .single-testimonials-img .testimonials-img2 {
+    left: auto;
+    right: 0;
+  }
+  .single-testimonials-img .testimonials-img3 {
+    right: auto;
+    left: 16px;
+  }
+  .testimonials-slider.owl-theme .owl-nav [class*=owl-] {
+    left: 0;
+  }
+  .testimonials-slider.owl-theme .owl-nav .owl-next {
+    left: auto;
+    right: 0;
+  }
+  .subscribe-area::after {
+    left: auto;
+    right: 0;
+    border-radius: 0px;
+  }
+  .footer-widget p {
+    margin-right: 0;
+    margin-left: 0;
+  }
+  .footer-widget.footer-widget-link2 {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .footer-widget.footer-widget-link {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .mean-container .mean-nav ul li a.mean-expand {
+    text-align: left;
+  }
+  .mean-container .mean-nav ul li a {
+    float: right;
+    text-align: right;
+  }
+  .header-area.style-2 .header-right-content ul li {
+    margin-right: 0;
+  }
+  .single-banner-two-content {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .single-about-2-content .section-title p {
+    margin-right: 0;
+    margin-left: 0;
+  }
+  .single-banner-two-content p {
+    margin-right: 0;
+  }
+  .about2-img .about2-odometer-card {
+    left: auto;
+    right: 0;
+  }
+  .about2-img {
+    margin-left: 0;
+    margin-right: 0;
+  }
+  .odometer-two-area .col-lg-3:nth-child(1) .odometer-two-content {
+    left: auto;
+    right: 0;
+  }
+  .odometer-two-area .col-lg-3:nth-child(2) .odometer-two-content {
+    left: auto;
+    right: 0;
+  }
+  .odometer-two-area .col-lg-3:nth-child(4) .odometer-two-content {
+    left: 0;
+    right: 0;
+  }
+  .odometer-two-content h2 .target {
+    right: auto;
+    left: 5px;
+  }
+  .single-services-two-content {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .single-services-two-content .services-card-two {
+    left: auto;
+    right: 0;
+  }
+  .single-services-two-content .services-card-two.card2 {
+    right: 0;
+  }
+  .single-services-two-content .services-card-two.card3 {
+    right: 0;
+  }
+  .single-services-two-content .services-card-two.card4 {
+    right: 0;
+  }
+  .single-blog-card .single-blog-content ul li {
+    margin-left: 0;
+  }
+  .odometer-two-area {
+    overflow: hidden;
+  }
+  .single-services-details-content {
+    padding-right: 0;
+    padding-left: 0;
+  }
+  .contact-card-item .contact-card {
+    padding: 15px 80px 15px 17px;
+  }
+  .contact-card-item .contact-card .contact-icon {
+    right: 15px;
+  }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 991px) {
+  .mean-container a.meanmenu-reveal {
+    right: auto !important;
+    left: 0 !important;
+  }
+  .others-option-for-responsive .dot-menu {
+    right: auto;
+    left: 52px;
+  }
+  .single-services-details-content {
+    padding-right: 0;
+    padding-left: 0;
+  }
+  .header-right-content ul li {
+    padding-right: 25px;
+    margin-left: 35px;
+  }
+  .header-right-content ul li::after {
+    left: -15px;
+  }
+  .contact-card-item .contact-card {
+    padding: 15px 80px 15px 17px;
+  }
+  .contact-card-item .contact-card .contact-icon {
+    right: 15px;
+  }
+  .others-option-for-responsive .container .container {
+    right: auto;
+    left: 10px;
+  }
+  .others-option-for-responsive .container .container .option-inner .others-options .option-item .searchbtn {
+    margin-right: 0;
+    margin-left: 15px;
+  }
+  .single-banner-content {
+    margin-right: 0;
+    margin-left: 0;
+  }
+  .single-banner-image .customer-services {
+    padding: 20px 70px 20px 10px;
+  }
+  .panther-area::after {
+    border-radius: 0px;
+  }
+  .single-about-image .about-shape-1 {
+    left: auto;
+    right: 30px;
+  }
+  .single-about-content .about-btn .call-experts {
+    padding-right: 65px;
+  }
+  .free-quote-image .free-quote-main {
+    margin-right: 0;
+    margin-left: 0;
+    right: 0;
+  }
+  .free-quote-image .free-quote-shape {
+    left: 0;
+    right: 0;
+  }
+  .single-odometer-item h2 .target {
+    right: auto;
+    left: 0;
+  }
+  .odometer-area .col-lg-8 .col-lg-4:nth-child(3) .single-odometer-item {
+    right: auto;
+    left: 0;
+  }
+  .single-odometer-item-2 {
+    margin-left: 0;
+    margin-right: 0;
+  }
+  .single-testimonials-img .testimonials-main {
+    left: 0;
+    right: 0;
+  }
+  .single-testimonials-img .testimonials-img2 {
+    left: auto;
+    right: 0;
+  }
+  .single-testimonials-img .testimonials-img3 {
+    right: auto;
+    left: 16px;
+  }
+  .testimonials-slider.owl-theme .owl-nav [class*=owl-] {
+    left: 0;
+  }
+  .testimonials-slider.owl-theme .owl-nav .owl-next {
+    left: auto;
+    right: 0;
+  }
+  .subscribe-area::after {
+    left: auto;
+    right: 0;
+    border-radius: 0px;
+  }
+  .footer-widget p {
+    margin-right: 0;
+    margin-left: 0;
+  }
+  .footer-widget.footer-widget-link2 {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .footer-widget.footer-widget-link {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .mean-container .mean-nav ul li a.mean-expand {
+    text-align: left;
+  }
+  .mean-container .mean-nav ul li a {
+    float: right;
+    text-align: right;
+  }
+  .mean-container .mean-nav ul li a.mean-expand {
+    width: 95%;
+  }
+  .single-banner-image .customer-services {
+    margin-left: unset;
+    margin-right: auto !important;
+  }
+  .footer-area .col-lg-3:nth-child(4) .footer-widget {
+    padding-right: 0;
+  }
+  .header-area.style-2 .header-right-content ul li {
+    margin-right: 0;
+  }
+  .single-banner-two-content {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .single-about-2-content .section-title p {
+    margin-right: 0;
+    margin-left: 0;
+  }
+  .single-banner-two-content p {
+    margin-right: 0;
+  }
+  .about2-img .about2-odometer-card {
+    left: auto;
+    right: 0;
+  }
+  .about2-img {
+    margin-left: 0;
+    margin-right: 0;
+  }
+  .odometer-two-area .col-lg-3:nth-child(1) .odometer-two-content {
+    left: auto;
+    right: 0;
+  }
+  .odometer-two-area .col-lg-3:nth-child(2) .odometer-two-content {
+    left: auto;
+    right: 0;
+  }
+  .odometer-two-area .col-lg-3:nth-child(4) .odometer-two-content {
+    left: 0;
+    right: 0;
+  }
+  .odometer-two-content h2 .target {
+    right: auto;
+    left: 5px;
+  }
+  .single-services-two-content {
+    padding-right: 300px;
+  }
+  .single-services-two-content .services-btn {
+    right: 0;
+  }
+  .single-services-two-content .services-shape3 {
+    right: 110px;
+  }
+  .single-blog-card .single-blog-content ul li {
+    margin-left: 0;
+  }
+  .odometer-two-area {
+    overflow: hidden;
+  }
+  .services-two-area {
+    overflow: hidden;
+  }
+  .footer-widget .touch-content {
+    padding: 4px 60px 3px 10px;
+  }
+  .banner-three-area .banner-three-img6 {
+    right: auto;
+    left: 65px;
+  }
+  .banner-three-area .banner-three-img13 {
+    left: 95px;
+    top: 65px;
+  }
+}
+
+@media only screen and (min-width: 992px) and (max-width: 1199px) {
+  .mean-container a.meanmenu-reveal {
+    right: auto !important;
+    left: 0 !important;
+  }
+  .others-option-for-responsive .dot-menu {
+    right: auto;
+    left: 52px;
+  }
+  .header-right-content ul li {
+    padding-right: 25px;
+    margin-left: 35px;
+  }
+  .header-right-content ul li::after {
+    left: -15px;
+  }
+  .contact-card-item .contact-card {
+    padding: 15px 80px 15px 17px;
+  }
+  .contact-card-item .contact-card .contact-icon {
+    right: 15px;
+  }
+  .single-services-details-content {
+    padding-right: 0;
+    padding-left: 0;
+  }
+  .others-option-for-responsive .container .container {
+    right: auto;
+    left: 10px;
+  }
+  .others-option-for-responsive .container .container .option-inner .others-options .option-item .searchbtn {
+    margin-right: 0;
+    margin-left: 15px;
+  }
+  .single-banner-content {
+    margin-right: 0;
+    margin-left: 0;
+  }
+  .single-banner-image .customer-services {
+    padding: 20px 70px 20px 10px;
+  }
+  .panther-area::after {
+    border-radius: 0px;
+  }
+  .single-about-image .about-shape-1 {
+    left: auto;
+    right: 30px;
+  }
+  .single-about-content .about-btn .call-experts {
+    padding-right: 65px;
+  }
+  .free-quote-image .free-quote-main {
+    margin-right: 0;
+    margin-left: 0;
+    right: 0;
+  }
+  .free-quote-image .free-quote-shape {
+    left: 0;
+    right: 0;
+  }
+  .single-odometer-item h2 .target {
+    right: auto;
+    left: 0;
+  }
+  .odometer-area .col-lg-8 .col-lg-4:nth-child(3) .single-odometer-item {
+    right: auto;
+    left: 0;
+  }
+  .single-odometer-item-2 {
+    margin-left: 0;
+    margin-right: 0;
+  }
+  .single-testimonials-img .testimonials-main {
+    left: 0;
+    right: 0;
+  }
+  .single-testimonials-img .testimonials-img2 {
+    left: auto;
+    right: 0;
+  }
+  .single-testimonials-img .testimonials-img3 {
+    right: auto;
+    left: 16px;
+  }
+  .testimonials-slider.owl-theme .owl-nav [class*=owl-] {
+    left: 0;
+  }
+  .testimonials-slider.owl-theme .owl-nav .owl-next {
+    left: auto;
+    right: 0;
+  }
+  .subscribe-area::after {
+    left: auto;
+    right: 0;
+    border-radius: 0px;
+  }
+  .footer-widget p {
+    margin-right: 0;
+    margin-left: 0;
+  }
+  .footer-widget.footer-widget-link2 {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .footer-widget.footer-widget-link {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .mean-container .mean-nav ul li a.mean-expand {
+    text-align: left;
+  }
+  .mean-container .mean-nav ul li a {
+    float: right;
+    text-align: right;
+  }
+  .mean-container .mean-nav ul li a.mean-expand {
+    width: 95%;
+  }
+  .single-banner-image .customer-services {
+    margin-left: unset;
+    margin-right: auto !important;
+  }
+  .footer-area .col-lg-3:nth-child(4) .footer-widget {
+    padding-right: 0;
+  }
+  .header-area.style-2 .header-right-content ul li {
+    margin-right: 0;
+  }
+  .single-banner-two-content {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .single-about-2-content .section-title p {
+    margin-right: 0;
+    margin-left: 0;
+  }
+  .single-banner-two-content p {
+    margin-right: 0;
+  }
+  .about2-img {
+    margin-left: 0;
+    margin-right: 0;
+  }
+  .odometer-two-area .col-lg-3:nth-child(1) .odometer-two-content {
+    left: auto;
+    right: 0;
+  }
+  .odometer-two-area .col-lg-3:nth-child(2) .odometer-two-content {
+    left: auto;
+    right: 0;
+  }
+  .odometer-two-area .col-lg-3:nth-child(4) .odometer-two-content {
+    left: 0;
+    right: 0;
+  }
+  .odometer-two-content h2 .target {
+    right: auto;
+    left: 5px;
+  }
+  .single-services-two-content {
+    padding-right: 158px;
+  }
+  .single-services-two-content .services-shape3 {
+    left: auto;
+    right: 0;
+  }
+  .single-blog-card .single-blog-content ul li {
+    margin-left: 0;
+  }
+  .odometer-two-area {
+    overflow: hidden;
+  }
+  .services-two-area {
+    overflow: hidden;
+  }
+}
+
+@media only screen and (min-width: 1200px) and (max-width: 1399px) {
+  .mean-container a.meanmenu-reveal {
+    right: auto !important;
+    left: 0 !important;
+  }
+  .others-option-for-responsive .dot-menu {
+    right: auto;
+    left: 52px;
+  }
+  .header-right-content ul li {
+    padding-right: 25px;
+    margin-left: 35px;
+  }
+  .header-right-content ul li::after {
+    left: -15px;
+  }
+  .others-option-for-responsive .container .container {
+    right: auto;
+    left: 10px;
+  }
+  .others-option-for-responsive .container .container .option-inner .others-options .option-item .searchbtn {
+    margin-right: 0;
+    margin-left: 15px;
+  }
+  .single-banner-content {
+    margin-right: 0;
+    margin-left: 0;
+  }
+  .single-banner-image .customer-services {
+    padding: 20px 70px 20px 10px;
+  }
+  .panther-area::after {
+    border-radius: 0px;
+  }
+  .single-about-image .about-shape-1 {
+    left: auto;
+    right: 30px;
+  }
+  .single-about-content .about-btn .call-experts {
+    padding-right: 65px;
+  }
+  .free-quote-image .free-quote-main {
+    margin-right: 0;
+    margin-left: 0;
+    right: 0;
+  }
+  .free-quote-image .free-quote-shape {
+    left: 0;
+    right: 0;
+  }
+  .single-odometer-item h2 .target {
+    right: auto;
+    left: 0;
+  }
+  .odometer-area .col-lg-8 .col-lg-4:nth-child(3) .single-odometer-item {
+    right: auto;
+    left: 0;
+  }
+  .single-odometer-item-2 {
+    margin-left: 0;
+    margin-right: 0;
+  }
+  .single-testimonials-img .testimonials-main {
+    left: 0;
+    right: 0;
+  }
+  .single-testimonials-img .testimonials-img2 {
+    left: auto;
+    right: 0;
+  }
+  .single-testimonials-img .testimonials-img3 {
+    right: auto;
+    left: 16px;
+  }
+  .testimonials-slider.owl-theme .owl-nav [class*=owl-] {
+    left: 0;
+  }
+  .testimonials-slider.owl-theme .owl-nav .owl-next {
+    left: auto;
+    right: 0;
+  }
+  .subscribe-area::after {
+    left: auto;
+    right: 0;
+    border-radius: 0px;
+  }
+  .footer-widget p {
+    margin-right: 0;
+    margin-left: 0;
+  }
+  .footer-widget.footer-widget-link2 {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .footer-widget.footer-widget-link {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .mean-container .mean-nav ul li a.mean-expand {
+    text-align: left;
+  }
+  .mean-container .mean-nav ul li a {
+    float: right;
+    text-align: right;
+  }
+  .mean-container .mean-nav ul li a.mean-expand {
+    width: 95%;
+  }
+  .single-banner-image .customer-services {
+    margin-left: unset;
+    margin-right: auto !important;
+  }
+  .footer-area .col-lg-3:nth-child(4) .footer-widget {
+    padding-right: 0;
+  }
+  .header-area.style-2 .header-right-content ul li {
+    margin-right: 0;
+  }
+  .single-banner-two-content {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .single-about-2-content .section-title p {
+    margin-right: 0;
+    margin-left: 0;
+  }
+  .single-banner-two-content p {
+    margin-right: 0;
+  }
+  .about2-img {
+    margin-left: 0;
+    margin-right: 0;
+  }
+  .odometer-two-area .col-lg-3:nth-child(1) .odometer-two-content {
+    left: auto;
+    right: 0;
+  }
+  .odometer-two-area .col-lg-3:nth-child(2) .odometer-two-content {
+    left: auto;
+    right: 0;
+  }
+  .odometer-two-area .col-lg-3:nth-child(4) .odometer-two-content {
+    left: 0;
+    right: 0;
+  }
+  .odometer-two-content h2 .target {
+    right: auto;
+    left: 5px;
+  }
+  .single-services-two-content {
+    padding-right: 170px;
+  }
+  .single-services-two-content .services-shape3 {
+    left: auto;
+    right: 25px;
+  }
+  .single-blog-card .single-blog-content ul li {
+    margin-left: 0;
+  }
+  .odometer-two-area {
+    overflow: hidden;
+  }
+  .services-two-area {
+    overflow: hidden;
+  }
+}
+
+@media only screen and (min-width: 1600px) {
+  .single-banner-image .customer-services {
+    margin-right: auto !important;
+    margin-left: -61px;
+  }
+  .testimonials-slider.owl-theme .owl-nav {
+    right: auto !important;
+    left: -120px;
+  }
+  .subscribe-two-area::before {
+    right: auto;
+    left: 0;
+  }
+  .subscribe-two-area::after {
+    right: auto !important;
+    left: 182px;
+  }
+}
+/*# sourceMappingURL=rtl.css.map */
